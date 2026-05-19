@@ -1,0 +1,131 @@
+*{
+    padding:0 ;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+      font-family: "Outfit", sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items:center;
+      background-color:hsl(217, 54%, 11%) ;
+}
+.card{
+    background-color:hsl(216, 50%, 16%) !important ; 
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+    width:350px;
+    margin:200px;
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+.image{
+    width:100%;
+    border-radius: 8px;
+    overflow: hidden;
+    border-radius:8px;
+    aspect-ratio:1/1 ;
+    position: relative;
+    margin-bottom:25px;
+    cursor: pointer;
+    
+}
+.image img{
+    width: 100%;
+    height:100% ;
+    display: block;
+}
+.image::after{
+ content:"";
+ position: absolute;
+background-color: hsla(178, 100%, 50%, 0.402);
+left:0;
+top:0;
+width: 100%;
+height: 100%;
+background-image:url(images/icon-view.svg) ;
+background-repeat:no-repeat;
+background-position:center ;
+opacity:0;
+transition:0.3s;
+}
+.image:hover::after{
+   opacity: 1;
+}
+.info h2{
+    color:#ffffff;
+    margin-bottom: 15px;
+    transition:0.3s;
+    cursor: pointer;
+
+}
+.info h2:hover{
+    color:hsl(178, 100%, 50%) ;
+}
+.info .text{
+    color: #8bacd9;
+    font-weight:300 ;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.price{
+    display: flex;
+    justify-content:space-between;
+   
+}
+.a{
+    display: flex;
+    align-items:center;
+    gap:6px;
+}
+.a .amount{
+    color:hsl(178, 100%, 50%) ;
+    font-weight:600;
+    
+}
+.d{
+    display: flex;
+    align-items:center;
+    gap:6px;
+}
+.d .duration{
+     color: #8bacd9 ;
+    font-weight:600;
+}
+.line{
+    background-color: #8bacd9 ;
+    height: 1px;
+    border:none;
+    margin:25px 0;
+}
+.avatar{
+display: flex;
+align-items: center;
+gap:16px;
+margin-bottom:15px;
+}
+.avatar img{
+    width: 33px;
+    height:33px;
+    border:  1px solid white ;
+    border-radius:50%;
+}
+.avatar p{
+     color: #8bacd9
+}
+.avatar p b{
+    color: #ffffffb8;
+    font-weight:400 ;
+    transition:0.3s;
+    cursor: pointer;
+
+}
+.avatar p b:hover{
+    color:hsl(178, 100%, 50%) ;
+}
+@media (max-width:768px){
+    .card{
+        margin:50px 0 ;
+    }
+}
+
